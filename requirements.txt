@@ -1,0 +1,6 @@
+torch
+torchvision
+numpy
+Pillow
+ultralytics==8.3.40
+cryptography
